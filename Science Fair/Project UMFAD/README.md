@@ -6,5 +6,7 @@
 
 ## I have not yet made a video on this project, but I might soon, so check out my [YT channel](https://www.youtube.com/@ArZ0n_official) for updates!!!
 
+#### Also, if you want to use/test this project, you MUST credit my Youtube Channel or this repository.
+
 ### By: ArZon
 ****
